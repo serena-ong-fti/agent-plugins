@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agent Plugins for AWS — Supercharge your coding agent</title>
+    <meta
+      name="description"
+      content="Skills, MCP servers, and agent configs that teach your coding assistant to build on AWS."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="#top">⚡ Agent Plugins <span>for AWS</span></a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+          <span class="sr-only">Toggle navigation</span>☰
+        </button>
+        <nav id="nav-links" class="nav-links">
+          <a href="#plugins">Plugins</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+          <a class="btn btn-small" href="#pricing">Get started</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-inner">
+          <p class="eyebrow">New: 9 plugins and counting</p>
+          <h1>Teach your coding agent to <em>ship on AWS</em>.</h1>
+          <p class="lead">
+            Drop-in bundles of skills, MCP servers, and agent configurations. Ask your assistant
+            to “host this on AWS” and get an architecture, a cost estimate, and working IaC — in
+            minutes, not sprints.
+          </p>
+          <div class="hero-cta">
+            <a class="btn" href="#pricing">See pricing</a>
+            <a class="btn btn-ghost" href="#plugins">Browse plugins</a>
+          </div>
+          <pre class="terminal"><code><span class="prompt">$</span> /plugin install deploy-on-aws@agent-plugins-for-aws
+✔ Installed 1 skill, 3 MCP servers
+<span class="prompt">&gt;</span> deploy this app to AWS
+→ Fargate + ALB · Aurora Serverless v2 · est. $42/mo (dev)</code></pre>
+        </div>
+      </section>
+
+      <section id="plugins" class="section">
+        <div class="container">
+          <h2>Plugins that just work</h2>
+          <p class="section-lead">
+            Skills auto-trigger from intent. No slash commands to memorize.
+          </p>
+          <div class="grid features">
+            <article class="card">
+              <div class="icon" aria-hidden="true">🚀</div>
+              <h3>deploy-on-aws</h3>
+              <p>Architecture recommendations, cost estimates, and CDK you can actually deploy.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">🗺️</div>
+              <h3>amazon-location-service</h3>
+              <p>Maps, geocoding, places search, and routing wired up with best practices.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">🗄️</div>
+              <h3>databases-on-aws</h3>
+              <p>Schema design, queries, and migrations — starting with Aurora DSQL.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">λ</div>
+              <h3>aws-serverless</h3>
+              <p>Design, build, test, and debug serverless apps without the YAML fatigue.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">🔁</div>
+              <h3>migration-to-aws</h3>
+              <p>Plan and execute moves from other clouds with a clear, step-by-step path.</p>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">🧠</div>
+              <h3>sagemaker-ai</h3>
+              <p>Train, tune, and deploy models with SageMaker AI expertise in your editor.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section section-alt">
+        <div class="container">
+          <h2>Simple, made-up pricing</h2>
+          <p class="section-lead">
+            The plugins are open source. These plans are pretend — but they look great.
+          </p>
+          <div class="grid pricing">
+            <article class="card plan">
+              <h3>Hobby</h3>
+              <p class="price">$0<span>/mo</span></p>
+              <ul>
+                <li>All open-source plugins</li>
+                <li>Community support</li>
+                <li>Unlimited side projects</li>
+              </ul>
+              <a class="btn btn-ghost" href="#contact">Start free</a>
+            </article>
+            <article class="card plan plan-featured">
+              <p class="badge">Most popular</p>
+              <h3>Team</h3>
+              <p class="price">$19<span>/seat/mo</span></p>
+              <ul>
+                <li>Everything in Hobby</li>
+                <li>Shared plugin configs</li>
+                <li>Priority email support</li>
+                <li>Monthly architecture review</li>
+              </ul>
+              <a class="btn" href="#contact">Start trial</a>
+            </article>
+            <article class="card plan">
+              <h3>Enterprise</h3>
+              <p class="price">Let’s talk</p>
+              <ul>
+                <li>Everything in Team</li>
+                <li>Private marketplace</li>
+                <li>SSO &amp; audit logs</li>
+                <li>Dedicated solutions architect</li>
+              </ul>
+              <a class="btn btn-ghost" href="#contact">Contact sales</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container contact">
+          <div>
+            <h2>Get in touch</h2>
+            <p class="section-lead">
+              Questions, feature ideas, or just want to say hi? Drop us a line and a very real
+              human (or agent) will get back to you.
+            </p>
+          </div>
+          <form id="contact-form" class="card form" novalidate>
+            <label>
+              Name
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label>
+              Plan
+              <select name="plan">
+                <option>Hobby</option>
+                <option selected>Team</option>
+                <option>Enterprise</option>
+              </select>
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button class="btn" type="submit">Send message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 Agent Plugins for AWS (demo landing page). Not an actual product offering.</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
